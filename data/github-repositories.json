@@ -1,7 +1,7 @@
 {
   "source": "GitHub REST API",
   "owner": "nararyajayautamagroub",
-  "fetchedAt": "2026-12-26T00:36:52.428Z",
+  "fetchedAt": "2026-12-26T13:46:47.210Z",
   "repositoryCount": 10,
   "repositories": [
     {
@@ -16,12 +16,12 @@
         "description": null,
         "created_at": "2026-09-19T14:49:05Z",
         "updated_at": "2026-11-12T14:06:07Z",
-        "pushed_at": "2026-12-25T20:34:23Z",
+        "pushed_at": "2026-12-26T00:36:53Z",
         "stargazers_count": 0,
         "forks_count": 0,
         "open_issues_count": 0,
         "language": "TypeScript",
-        "size": 4510,
+        "size": 4512,
         "archived": false,
         "disabled": false,
         "topics": []
@@ -94,6 +94,13 @@
       "latestRelease": null,
       "commits": [
         {
+          "sha": "f93588452ed5d2df4b4703ed7dca0de9e8d914ce",
+          "message": "chore: refresh GitHub repository snapshot",
+          "author": "github-actions[bot]",
+          "date": "2026-12-26T00:36:52Z",
+          "url": "https://github.com/nararyajayautamagroub/nararyagarage-website/commit/f93588452ed5d2df4b4703ed7dca0de9e8d914ce"
+        },
+        {
           "sha": "309e2da42c108a0e992f8aec48abe897aaeec382",
           "message": "chore: refresh GitHub repository snapshot",
           "author": "github-actions[bot]",
@@ -120,13 +127,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-25T00:49:28Z",
           "url": "https://github.com/nararyajayautamagroub/nararyagarage-website/commit/7cbe624808678ed393872d9d9ed51e275590acb3"
-        },
-        {
-          "sha": "47763405e37b37573736d4209c3117e05a89de9b",
-          "message": "chore: refresh GitHub repository snapshot",
-          "author": "github-actions[bot]",
-          "date": "2026-12-24T20:39:59Z",
-          "url": "https://github.com/nararyajayautamagroub/nararyagarage-website/commit/47763405e37b37573736d4209c3117e05a89de9b"
         }
       ],
       "tree": [
@@ -1565,13 +1565,13 @@
         {
           "path": "data",
           "type": "tree",
-          "sha": "889f944ec25f691d010a42741da522e9c6cebe93"
+          "sha": "328c412a7c14d0f358b26772bd1531884dc0215b"
         },
         {
           "path": "data/github-repositories.json",
           "type": "blob",
-          "size": 221759,
-          "sha": "df47efa4d3bb9c5c1440e7624179ddb2d41ef410"
+          "size": 207643,
+          "sha": "ece69a43608a5272f0116d6517fe633799576a6e"
         },
         {
           "path": "data/repositories.ts",
@@ -1890,11 +1890,11 @@
         },
         {
           "path": "data/github-repositories.json",
-          "size": 221759,
+          "size": 207643,
           "content": null
         }
       ],
-      "scrapedAt": "2026-12-26T00:36:52.285Z"
+      "scrapedAt": "2026-12-26T13:46:47.058Z"
     },
     {
       "repository": {
@@ -1908,12 +1908,12 @@
         "description": null,
         "created_at": "2026-09-19T14:49:26Z",
         "updated_at": "2026-11-12T10:27:28Z",
-        "pushed_at": "2026-12-26T00:27:27Z",
+        "pushed_at": "2026-12-26T13:45:49Z",
         "stargazers_count": 0,
         "forks_count": 0,
         "open_issues_count": 0,
         "language": "JavaScript",
-        "size": 706,
+        "size": 719,
         "archived": false,
         "disabled": false,
         "topics": []
@@ -1948,39 +1948,39 @@
       "latestRelease": null,
       "commits": [
         {
+          "sha": "73d4688b852faabe7d7493ded7b009c1096a76b5",
+          "message": "chore: refresh live repository and public metadata",
+          "author": "github-actions[bot]",
+          "date": "2026-12-26T13:45:48Z",
+          "url": "https://github.com/nararyajayautamagroub/nexovonarsacorporation-website/commit/73d4688b852faabe7d7493ded7b009c1096a76b5"
+        },
+        {
+          "sha": "189701d2d8bb50dd6938001aeee7a2ef544e4820",
+          "message": "chore: refresh GitHub corporate data",
+          "author": "github-actions[bot]",
+          "date": "2026-12-26T07:52:47Z",
+          "url": "https://github.com/nararyajayautamagroub/nexovonarsacorporation-website/commit/189701d2d8bb50dd6938001aeee7a2ef544e4820"
+        },
+        {
+          "sha": "9be51d7bdf7cc40497c1f75f4afa56adacdca612",
+          "message": "chore: refresh live repository and public metadata",
+          "author": "github-actions[bot]",
+          "date": "2026-12-26T06:31:59Z",
+          "url": "https://github.com/nararyajayautamagroub/nexovonarsacorporation-website/commit/9be51d7bdf7cc40497c1f75f4afa56adacdca612"
+        },
+        {
+          "sha": "54f9dc1333909d5f89eb5ece7f617207245aadf0",
+          "message": "chore: refresh GitHub corporate data",
+          "author": "github-actions[bot]",
+          "date": "2026-12-26T01:45:39Z",
+          "url": "https://github.com/nararyajayautamagroub/nexovonarsacorporation-website/commit/54f9dc1333909d5f89eb5ece7f617207245aadf0"
+        },
+        {
           "sha": "d3ed1c46e6170a18eb4885816a898082412a8418",
           "message": "chore: refresh live repository and public metadata",
           "author": "github-actions[bot]",
           "date": "2026-12-26T00:27:26Z",
           "url": "https://github.com/nararyajayautamagroub/nexovonarsacorporation-website/commit/d3ed1c46e6170a18eb4885816a898082412a8418"
-        },
-        {
-          "sha": "2d277f47d23d5cc6d189218bb7390e558f20a335",
-          "message": "chore: refresh GitHub corporate data",
-          "author": "github-actions[bot]",
-          "date": "2026-12-25T21:34:58Z",
-          "url": "https://github.com/nararyajayautamagroub/nexovonarsacorporation-website/commit/2d277f47d23d5cc6d189218bb7390e558f20a335"
-        },
-        {
-          "sha": "e8c5e5e8ddc814ad5dbbf57229511d31493c1242",
-          "message": "chore: refresh live repository and public metadata",
-          "author": "github-actions[bot]",
-          "date": "2026-12-25T20:26:50Z",
-          "url": "https://github.com/nararyajayautamagroub/nexovonarsacorporation-website/commit/e8c5e5e8ddc814ad5dbbf57229511d31493c1242"
-        },
-        {
-          "sha": "c43f4d1d351007e219919dd98be58dbd5c8287c8",
-          "message": "chore: refresh GitHub corporate data",
-          "author": "github-actions[bot]",
-          "date": "2026-12-25T16:30:35Z",
-          "url": "https://github.com/nararyajayautamagroub/nexovonarsacorporation-website/commit/c43f4d1d351007e219919dd98be58dbd5c8287c8"
-        },
-        {
-          "sha": "2f54626dfda451c8802a1b888176307fff6c4fb2",
-          "message": "chore: refresh live repository and public metadata",
-          "author": "github-actions[bot]",
-          "date": "2026-12-25T14:48:23Z",
-          "url": "https://github.com/nararyajayautamagroub/nexovonarsacorporation-website/commit/2f54626dfda451c8802a1b888176307fff6c4fb2"
         }
       ],
       "tree": [
@@ -2111,7 +2111,7 @@
           "path": "external-live.js",
           "type": "blob",
           "size": 6991,
-          "sha": "00ba18f599725e0071d66f40c0d072e41b6d0510"
+          "sha": "81800630d06fb0db06fa25924f328fce3e37ffd3"
         },
         {
           "path": "gateway",
@@ -2134,7 +2134,7 @@
           "path": "github-live.js",
           "type": "blob",
           "size": 13960,
-          "sha": "1ac52db02eb55e17cfd7f729ddebcd5eca422e26"
+          "sha": "ce9f31de4835519c34ee8bc886581b0bedaf6cc7"
         },
         {
           "path": "i18n.js",
@@ -2277,7 +2277,7 @@
           "content": "# NEXOVONARSA CORPORATION — Corporate Project Control Center\n\nInternal-style single-page dashboard for monitoring the 2026–2030 corporate project portfolio.\n\n## Included\n- Corporate dashboard and status KPIs\n- Companies and business-unit overview\n- Central Projects database with search and filters\n- Project detail modal with corporate-control fields\n- Roadmap 2026–2030 and management hierarchy\n- Calendar/review cadence, milestones and tasks\n- Reports, risks, budget, documents and decisions\n- Notifications, team view and audit/activity log\n- CSV export of the current project filter\n- Responsive dark corporate interface with animated buttons and subtle shadows\n- System Health page for automated telemetry and integrity checks\n- Scraper Sources page for public metadata monitoring\n- Automated repository validator for data, routes, links and source integrity\n- 10-language interface: Indonesia, English, Melayu, Tiếng Việt, ไทย, 简体中文, 日本語, 한국어, العربية, Español\n- Email/password login, registration, password reset and Google OAuth UI\n- Account/profile state and settings for language, theme, reduced motion and auto-refresh\n- PWA shell and responsive touch-friendly layout for desktop, tablet and mobile\n- Static deployment, no build step required\n\n## Files\n- `index.html` — application shell\n- `styles.css` — responsive corporate UI\n- `data.js` — companies, roadmap and alerts\n- `portfolio.js` — project portfolio baseline\n- `app.js` — dashboard logic, filters, detail view and CSV export\n- `scripts/sync-github.mjs` — GitHub repository intelligence sync\n- `scripts/scrape-public.mjs` — public HTTPS metadata scraper with robots, retries, size/type/redirect safety and generated telemetry\n- `scripts/validate.mjs` — automated structural/data validation\\n- `scripts/smoke-test.mjs` — route-level browser-runtime smoke test\\n- `gateway/server.mjs` — optional Node.js static gateway with `/api/health` and `/api/version`\\n- `gateway/test.mjs` — gateway integration smoke test\\n- `package.json` — npm scripts for check, smoke, test, gateway, scraper and GitHub sync\n- `scrape-config.json` — public scraper source registry\n- `external-live.js` — generated scraper snapshot\\n- `icons/` — installable PWA icon assets\n- `.github/workflows/deploy.yml` — GitHub Pages deployment\n\n## Data governance\nThe baseline follows the supplied Corporate Project Roadmap. Progress is shown only when an authoritative value exists in the project registry; otherwise it remains `TBD`. PIC, target, budget and similar operational fields remain `TBD` until the responsible project owner supplies actual data. The dashboard does not invent operational metrics.\n\n**Last Update:** 10/08/2026  \n**Planning Period:** 2026–2030  \n**Document Owner:** NEXOVONARSA CORPORATION\n\n## Live GitHub integration\nThe Corporate Control Center now has a **Repository Intelligence** page. It synchronizes the owner's GitHub repositories through the GitHub API instead of maintaining a hand-edited project list.\n\n### What is synchronized\n- Repository inventory and visibility\n- Repository URL, default branch, language and size\n- Latest push/update timestamps\n- Latest commit\n- Open issues and pull requests\n- Branch count\n- Latest GitHub Actions workflow state\n- Corporate mapping (company, business unit and project)\n\n### Refresh model\nGitHub Actions runs repository synchronization and public metadata scraping every **15 minutes** and commits `github-live.js` plus `external-live.js` when data changes. This is near-real-time polling, not a permanent WebSocket connection. GitHub Pages remains static, so the design does not expose a GitHub token to browser JavaScript.\n\n### Private repositories\nFor cross-repository private-data access, create a GitHub fine-grained token with the minimum required read access and save it as the repository secret **GH_PAT**. Do not put the token in source files.\n\nWithout `GH_PAT`, the workflow falls back to `GITHUB_TOKEN`, which is intentionally limited by GitHub Actions permissions and may not be able to inspect private sibling repositories.\n\n### Current connected repositories\nThe connected GitHub account currently exposes these owned repositories to the corporate registry:\n- `nararya-customer-service-platform` (private)\n- `modbussid-converter`\n- `nararya-bot-discord`\n- `narasacakraperwana-website`\n- `nararyastudio-website`\n- `nararyagarage-website`\n- `nexovonarsacorporation-website`\n\nNew owned repositories are automatically discovered by the sync job. If a new repository has no corporate mapping, it appears as **UNMAPPED** until its mapping is added to `sync-config.json`.\n\n\n## Automated quality controls\n\nThe **Corporate Quality Gate** runs `scripts/validate.mjs` on pushes and pull requests. The validator checks JavaScript syntax, required files, portfolio fields, duplicate IDs, progress bounds, route coverage, GitHub URL safety, scraper configuration, generated snapshot structure and accidental token-like literals.\n\nThe scraper is intentionally metadata-only. It fetches configured public HTTPS pages, records title/description/canonical URL/HTTP status/fetch timing, and never requires credentials or private cookies. A failed public source is reported in the dashboard instead of being silently treated as healthy.\n\nThe **System Health** page is an operational view of the latest generated snapshots. It does not invent project progress, PIC, budget or target values; unknown operational values remain **TBD**.\n\n\n## Authentication and localization\n\nAuthentication is implemented with Supabase Auth in the browser. The repository contains a safe placeholder in `config.js`; replace only the Supabase project URL and publishable browser key. Never place a `service_role` credential in browser code.\n\nGoogle Sign-In requires the Google OAuth client plus Google provider configuration in Supabase. The setup steps are documented in [docs/AUTH_SETUP.md](docs/AUTH_SETUP.md). For GitHub Pages, the deploy workflow can generate the published `config.js` from repository secrets `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY`; the source repository keeps only safe placeholders.\n\nThe UI provides ten selectable languages and persists the selection locally. Theme, reduced motion and auto-refresh are also user settings. Authentication sessions are persisted by Supabase Auth rather than by storing raw passwords in the application.\n\n\n## NPM and Gateway Runtime\n\nThe repository now has an npm contract for local/server execution:\n\n```bash\nnpm install\nnpm test\nnpm start\n```\n\nThe frontend remains deployable as a static GitHub Pages site. The optional Node.js gateway serves the same frontend and exposes health/version endpoints for VPS, container or reverse-proxy environments. The project intentionally uses no frontend npm runtime dependencies, so the install step stays deterministic and lightweight.\n\nSee [docs/GATEWAY.md](docs/GATEWAY.md) for the gateway runbook.\n\n## Copyright Footer\n\nWebsite and bot surfaces use the required footer:\n\n**PT. NEXOVONARSACORPORATION - All Right Reserved**\n"
         }
       ],
-      "scrapedAt": "2026-12-26T00:36:52.229Z"
+      "scrapedAt": "2026-12-26T13:46:46.993Z"
     },
     {
       "repository": {
@@ -2358,7 +2358,7 @@
           "content": "# SMK PHI Landing Page\n\nLanding page sederhana dan responsif untuk pengenalan **SMK PHI (Persada Husada Indonesia)**.\n\n## Fitur\n- HTML semantik dan bahasa halaman Indonesia.\n- Desain responsif untuk ponsel, tablet, dan desktop.\n- Navigasi mobile dengan dukungan atribut aksesibilitas.\n- Metadata SEO dasar, Open Graph, dan structured data Schema.org.\n- CSS dan JavaScript ringan tanpa dependensi eksternal.\n- Menghindari publikasi alamat, nomor kontak, jurusan, dan data lain yang belum terverifikasi.\n\n## Struktur\n- `index.html`: halaman utama beserta CSS dan JavaScript.\n\n## Menjalankan secara lokal\nBuka `index.html` melalui browser. Tidak membutuhkan proses build atau instalasi paket.\n\n## Deploy dengan GitHub Pages\n1. Buka **Settings → Pages** di repository.\n2. Pilih **Deploy from a branch**.\n3. Pilih branch `main` dan folder `/(root)`, lalu simpan.\n4. Setelah deployment selesai, gunakan URL Pages yang diberikan GitHub sebagai URL resmi situs.\n\n## Catatan SEO\nSetelah URL publik ditetapkan, tambahkan URL kanonis dan sitemap yang memakai domain yang benar. Data kontak, alamat, program keahlian, serta tautan resmi sekolah perlu diverifikasi sebelum dipublikasikan. Structured data saat ini hanya memuat nama dan deskripsi umum.\n\n---\nDibuat sebagai landing page informasi SMK PHI.\n"
         }
       ],
-      "scrapedAt": "2026-12-26T00:36:52.115Z"
+      "scrapedAt": "2026-12-26T13:46:46.916Z"
     },
     {
       "repository": {
@@ -2539,7 +2539,7 @@
           "content": "# Nexovonarsa SuperApp\n\nResponsive web MVP for learning, entertainment discovery, games, security education, productivity, and a digital service store.\n\n## Current implementation\n\n- **Home portal** (`index.html`): responsive portal with feature search and categories.\n- **Store prototype** (`store.html`): searchable catalog, browser-side cart, checkout demo, demo transaction ID, 10-minute browser countdown, WhatsApp deep link, and AI assistant placeholder.\n- **Developer & Security Lab** (`developer-tools.html`): bug-report builder with TXT export, JSON validator, text inspector, demo ID generator, and manual WhatsApp compatibility and device-privacy checklists.\n- **Status page** (`status.html`): polls the public GitHub Actions API every 60 seconds to show recent workflow runs. This reflects workflow state, not full production uptime.\n- **Automated checks**: GitHub Actions runs the static-site checker and Playwright browser tests on pushes to `main` and pull requests targeting `main`; screenshot artifacts are uploaded by CI.\n\n## Real-time data integration plan\n\nThe ten-scraper architecture, source authorization rules, freshness/provenance contract, and production release checklist are documented in [`docs/REALTIME_DATA_10_SCRAPERS.md`](docs/REALTIME_DATA_10_SCRAPERS.md). The ten entries are adapter roles, **not live sources already connected**. The static site alone cannot provide secure server-side scraping or live AI.\n\n## Important limitations\n\nThis is a static web prototype, not a production-ready service.\n\n- **AI:** no live AI provider is connected. The assistant content is demo text. Real AI needs a secured server-side integration and a provider API key stored as a secret. Never put private API keys in browser JavaScript.\n- **Payments:** QRIS is a visual placeholder. No money is collected or verified. Real payments require a payment provider, server-side order records, signature-verified webhooks, and server-side expiry checks.\n- **WhatsApp:** the checkout creates a browser deep link only. It does not send automated messages or independently confirm payment.\n- **Data:** there is no backend, account system, persistent database, or connected live domain-specific data API. Browser-local notes remain in the current browser.\n- **Phone checks:** phone-number validation checks format only; it does not identify an owner or verify WhatsApp registration. Privacy checklists are manual guidance, not device scans.\n\nDo not describe demo data as real-time or verified production data.\n\n## Feature catalog\n\n### Learning\n- Qur'an reading module: planned; requires a verified and properly licensed source.\n- Shalawat audio player: planned; use authorized audio.\n- Study hub and learning checklist: demo.\n\n### Entertainment\n- Comic discovery and official provider links: planned.\n- Anime, film, music, and podcast discovery through licensed services: planned.\n- Mini-game / HTML5 game area: planned.\n\n### Communication\n- Opt-in messaging concept with rate limits, unsubscribe controls, and abuse prevention: planned.\n- Phone-number format validation: demo only.\n\n### Security\n- Device privacy checklist.\n- Wi-Fi security guidance for networks owned by the operator or explicitly authorized for assessment.\n- Website security checklist for authorized domains.\n- WhatsApp account-security guide.\n- No DDoS, Wi-Fi disruption, device intrusion, account takeover, spam, or crash/freeze payloads.\n\n### Productivity and developer tools\n- Browser-local notes: demo.\n- Live AI assistant: planned; secured backend and provider credentials required.\n- Authorized API playground: planned.\n- Bug-report builder with TXT export: local only; no server submission.\n- JSON validation, text inspection, and demo ID generation.\n- Feedback and help center: planned.\n\n## Run locally\n\nOpen `index.html` in a modern browser. The prototype has no local build step. Automated checks run in GitHub Actions and use Python, Node.js, and Playwright.\n\n## Enable GitHub Pages deployment\n\nThe deployment workflow is configured to run on pushes to `main`, but the repository's latest deployment attempt failed while configuring Pages. A repository owner must verify the hosting configuration and permissions:\n\n1. Open repository **Settings → Pages**.\n2. Set the build and deployment source to **GitHub Actions**.\n3. Confirm GitHub Actions is permitted to deploy Pages for this repository.\n4. Open the **Actions** tab and rerun the deployment workflow after fixing the configuration.\n5. Verify the published URL in **Settings → Pages** and test the deployed pages.\n\nA successful CI test does not mean the Pages deployment succeeded. Check each workflow result separately.\n\n## Automation and verification\n\n- A push to `main` triggers static checks and the Pages deployment workflow.\n- Pull requests targeting `main` trigger static checks.\n- CI uploads browser screenshots as an artifact for 14 days.\n- The status page refreshes workflow information every 60 seconds.\n- New functionality is not generated automatically by a commit. Code changes must still be implemented, reviewed, tested, and committed. Deployment only happens when the configured workflow succeeds.\n\n## Next engineering milestones\n\n1. Keep expanding automated tests, accessibility checks, and mobile browser coverage.\n2. Add unit tests and split larger scripts into maintainable modules.\n3. Build a secure backend with authentication, authorization, rate limiting, logging, and privacy controls before storing user data.\n4. Integrate live data APIs only after verifying their sources, freshness, licensing, and terms.\n5. Add AI through a secured backend and test provider errors, rate limits, and cost controls.\n6. Integrate payments only through a supported payment provider with server-side webhook verification.\n7. Add staging and production monitoring before presenting the app as production-ready.\n\n## Safety and content policy\n\nThis project is for lawful, consent-based use. Security modules should remain defensive and limited to systems the operator owns or has explicit permission to test. No DDoS tools, Wi-Fi killers, unauthorized phone access, WhatsApp crash/freeze exploits, spam payloads, or group takeovers are included.\n\n## Version\n\nWeb MVP: **0.4.2**. Features explicitly marked as demos or planned are not fully integrated live services.\n"
         }
       ],
-      "scrapedAt": "2026-12-26T00:36:52.225Z"
+      "scrapedAt": "2026-12-26T13:46:46.943Z"
     },
     {
       "repository": {
@@ -2984,7 +2984,7 @@
           "content": null
         }
       ],
-      "scrapedAt": "2026-12-26T00:36:52.275Z"
+      "scrapedAt": "2026-12-26T13:46:47.120Z"
     },
     {
       "repository": {
@@ -3912,7 +3912,7 @@
           "content": null
         }
       ],
-      "scrapedAt": "2026-12-26T00:36:52.428Z"
+      "scrapedAt": "2026-12-26T13:46:47.173Z"
     },
     {
       "repository": {
@@ -4089,7 +4089,7 @@
           "content": null
         }
       ],
-      "scrapedAt": "2026-12-26T00:36:52.409Z"
+      "scrapedAt": "2026-12-26T13:46:47.210Z"
     },
     {
       "repository": {
@@ -4121,7 +4121,7 @@
       "tree": [],
       "treeTruncated": false,
       "sourceFiles": [],
-      "scrapedAt": "2026-12-26T00:36:52.283Z"
+      "scrapedAt": "2026-12-26T13:46:47.091Z"
     },
     {
       "repository": {
@@ -4153,7 +4153,7 @@
       "tree": [],
       "treeTruncated": false,
       "sourceFiles": [],
-      "scrapedAt": "2026-12-26T00:36:52.289Z"
+      "scrapedAt": "2026-12-26T13:46:47.124Z"
     },
     {
       "repository": {
@@ -4185,7 +4185,7 @@
       "tree": [],
       "treeTruncated": false,
       "sourceFiles": [],
-      "scrapedAt": "2026-12-26T00:36:52.300Z"
+      "scrapedAt": "2026-12-26T13:46:47.153Z"
     }
   ]
 }
